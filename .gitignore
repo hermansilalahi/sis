@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# Firebase service account keys (SENSITIVE - never commit!)
+serviceAccountKey.json
+*serviceAccountKey*.json
+firebase-adminsdk*.json
+
+# Build outputs
+dist/
+build/
+.expo/
+.expo-shared/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React Native
+*.orig.*
+web-build/
